@@ -1,4 +1,4 @@
-# Brand Unpad: skill presentasi untuk Claude
+# Brand Unpad: skill presentasi
 
 Skill Claude untuk membuat presentasi PowerPoint (.pptx) sesuai identitas visual
 **Universitas Padjadjaran**. Skill ini memakai template PowerPoint resmi Unpad,
